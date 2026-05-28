@@ -12,6 +12,13 @@ Experienced **Fraud Analytics & Risk Operations Specialist** with over 7 years o
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
+### 🎯 Domain Expertise
+
+- **Risk Architecture:** Pattern recognition, fraud loops detection, and mitigation strategies for global platforms.
+- **Operations Automation:** Converting manual compliance and trust & safety workflows into automated data pipelines.
+- **Data-Driven Guardrails:** Leveraging analytics to design proactive risk frameworks rather than reactive rules.
+
+---
 
 ### 🚀 What I'm Up To
 - 🤖 **Agentic AI:** Building smart, autonomous workflows and LLM-driven agents.
