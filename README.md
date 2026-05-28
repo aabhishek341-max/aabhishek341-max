@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Abhishek! 👋
 
-<!--
-**aabhishek341-max/aabhishek341-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Experienced **Fraud Analytics & Risk Operations Specialist** with over 7 years of experience safeguarding global platforms. Currently bridging the gap between risk operations and data science by engineering automated solutions and exploring Agentic AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/sql-CC292B?style=for-the-badge&logo=sqlite&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🚀 What I'm Up To
+- 🤖 **Agentic AI:** Building smart, autonomous workflows and LLM-driven agents.
+- 📉 **Data Analytics:** Leveling up my Python and SQL frameworks for deep-dive risk forecasting and pattern recognition.
+- ⚙️ **Automation:** Streamlining repetitive operations into efficient, low-touch pipelines.
+
+---
+
+### 🤝 Connect with Me
+* 💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/abhishek-kapoor-489147159/)
